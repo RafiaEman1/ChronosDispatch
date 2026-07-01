@@ -1,0 +1,54 @@
+{
+  "model_type": "random_forest",
+  "feature_columns": [
+    "hour",
+    "day_of_week",
+    "is_weekend",
+    "is_rush_hour",
+    "hour_sin",
+    "hour_cos",
+    "dow_sin",
+    "dow_cos",
+    "zone_encoded",
+    "zone_hour",
+    "zone_rush",
+    "zone_weekend",
+    "zone_dow"
+  ],
+  "include_zone": true,
+  "target_col": "pickup_count",
+  "train_samples": 18895,
+  "test_samples": 4724,
+  "trained_at": "2026-02-06T14:18:39.959507",
+  "metrics": {
+    "train": {
+      "mae": 0.4231338745336602,
+      "rmse": 0.6620672016275334,
+      "r2": 0.17919325579354195,
+      "mean_actual": 1.3427361735908971,
+      "mean_predicted": 1.3439698835312044
+    },
+    "test": {
+      "mae": 0.4351722124663584,
+      "rmse": 0.675093586317677,
+      "r2": 0.11404596996807992,
+      "mean_actual": 1.323666384419983,
+      "mean_predicted": 1.3474616221802056
+    },
+    "feature_importance": {
+      "zone_hour": 0.2722342989555153,
+      "zone_dow": 0.12381166060986096,
+      "hour_sin": 0.10043421393140045,
+      "hour_cos": 0.0967604864173291,
+      "hour": 0.08853953174814012,
+      "dow_sin": 0.07878361538766608,
+      "day_of_week": 0.060118260996001205,
+      "zone_rush": 0.05055127533969594,
+      "zone_weekend": 0.04750150721907458,
+      "dow_cos": 0.034550088217301315,
+      "zone_encoded": 0.03236670696554211,
+      "is_rush_hour": 0.008054162232043057,
+      "is_weekend": 0.006294191980429746
+    }
+  }
+}
